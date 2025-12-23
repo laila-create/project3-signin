@@ -1,0 +1,12 @@
+.my-background-hero {
+    background: url('/images/background.jpg') center / cover no-repeat; 
+    height: 100vh;
+    position:relative; 
+}
+
+.devider{
+    width: 330px;
+    height: 1px;
+    background-color: #EBEAED;
+}
+
